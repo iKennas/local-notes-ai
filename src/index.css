@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #faf8f5;
+  color: #1a1a1a;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  border-right: 1px solid #e0dcd4;
+  padding: 1rem;
+  background: #f3efe8;
+}
+
+.main {
+  padding: 1.5rem;
+  display: grid;
+  gap: 1rem;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+textarea.editor {
+  min-height: 220px;
+  font-family: ui-monospace, monospace;
+}
+
+button {
+  background: #2d5a27;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.45rem 0.9rem;
+  cursor: pointer;
+}
+
+.note-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  color: inherit;
+  border: none;
+  padding: 0.4rem 0;
+  cursor: pointer;
+}
+
+.note-item.active {
+  font-weight: bold;
+}
+
+.preview {
+  border-top: 1px solid #e0dcd4;
+  padding-top: 1rem;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.links,
+.search-results {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+}
